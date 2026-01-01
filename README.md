@@ -179,10 +179,17 @@ flutter pub get
 
 ### 3️⃣ 填入自己开放平台的 KEY
 
-android\app\src\main\AndroidManifest.xml
+# 路径
+
+```xml
+---android\app\src\main\AndroidManifest.xml
+```
+
+```dart
 <meta-data
             android:name="com.baidu.lbsapi.API_KEY"
             android:value="请在此输入您在开放平台上申请的API_KEY" />
+```
 
 ---
 
@@ -198,13 +205,13 @@ flutter run
 
 ## 🖼️ 运行成功示例
 
-![](images/3e686f2a91c5ae0d9c847d84a0091e3f.jpg)
-![](images/5ca16a99312f5b6ccab6f1094e9baa79.jpg)
-![](images/5f1117ed6d3c9ed8e47d6848a09f937f.jpg)
-![](images/66f2747e095b30a72095ad2cffd40893.jpg)
-![](images/983af04dc57b0e27434f5fafbd3ff271.jpg)
-![](images/b5837bb924d1fc7acc9a67311bd43e6b.jpg)
-![](images/d5e037710f8c212dfd2e20ea86b0f9c7.jpg)
+<img src="images/3e686f2a91c5ae0d9c847d84a0091e3f.jpg" width="240" />
+<img src="images/5ca16a99312f5b6ccab6f1094e9baa79.jpg" width="240" />
+<img src="images/5f1117ed6d3c9ed8e47d6848a09f937f.jpg" width="240" />
+<img src="images/66f2747e095b30a72095ad2cffd40893.jpg" width="240" />
+<img src="images/983af04dc57b0e27434f5fafbd3ff271.jpg" width="240" />
+<img src="images/b5837bb924d1fc7acc9a67311bd43e6b.jpg" width="240" />
+<img src="images/d5e037710f8c212dfd2e20ea86b0f9c7.jpg" width="240" />
 
 ---
 
